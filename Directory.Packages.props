@@ -34,21 +34,21 @@
         <PackageVersion Include="OpenTelemetry" Version="1.21.0" />
         <PackageVersion Include="OpenTelemetry.Exporter.Console" Version="1.21.0" />
         <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.21.0" />
-        <PackageVersion Include="Serilog" Version="4.4.1" />
+        <PackageVersion Include="Serilog" Version="4.4.2" />
         <PackageVersion Include="Serilog.Enrichers.Process" Version="3.0.0" />
         <PackageVersion Include="Serilog.Enrichers.Thread" Version="4.0.0" />
-        <PackageVersion Include="Serilog.Extensions.Logging" Version="11.0.0" />
-        <PackageVersion Include="Serilog.Settings.Configuration" Version="11.0.0" />
-        <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.1" />
-        <PackageVersion Include="Serilog.Sinks.OpenTelemetry" Version="4.3.0" />
+        <PackageVersion Include="Serilog.Extensions.Logging" Version="11.0.1" />
+        <PackageVersion Include="Serilog.Settings.Configuration" Version="11.0.1" />
+        <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.2" />
+        <PackageVersion Include="Serilog.Sinks.OpenTelemetry" Version="4.3.1" />
         <PackageVersion Include="Serilog.Sinks.Seq" Version="9.2.0" />
         <PackageVersion Include="Testcontainers.Neo4j" Version="4.17.0" />
         <PackageVersion Include="Verify.XunitV3" Version="33.8.0" />
-        <PackageVersion Include="xunit.v3.mtp-v2" Version="4.0.3" />
+        <PackageVersion Include="xunit.v3.mtp-v2" Version="4.0.4" />
         <!-- Narrow (non-MTP) xunit.v3 components for the shipped compatibility-test package:
              attributes + TestContext + ITraitAttribute (extensibility.core) and Assert (assert),
              so external consumers are not transitively pinned to Microsoft.Testing.Platform. -->
-        <PackageVersion Include="xunit.v3.assert" Version="4.0.3" />
-        <PackageVersion Include="xunit.v3.extensibility.core" Version="4.0.3" />
+        <PackageVersion Include="xunit.v3.assert" Version="4.0.4" />
+        <PackageVersion Include="xunit.v3.extensibility.core" Version="4.0.4" />
     </ItemGroup>
 </Project>
