@@ -18,22 +18,22 @@
         <PackageVersion Include="Cvoya.Graph.Neo4j" Version="$(Version)" />
         <PackageVersion Include="Cvoya.Graph.Serialization" Version="$(Version)" />
         <PackageVersion Include="Cvoya.Graph.Serialization.CodeGen" Version="$(Version)" />
-        <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.12.0" />
-        <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" />
+        <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.13.0" />
+        <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.13.0" />
         <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Analyzer.Testing.XUnit" Version="1.1.2" />
         <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.CodeFix.Testing.XUnit" Version="1.1.2" />
-        <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.12.0" />
-        <PackageVersion Include="Microsoft.Extensions.Configuration.Json" Version="11.0.0" />
-        <PackageVersion Include="Microsoft.Extensions.Logging" Version="11.0.0" />
-        <PackageVersion Include="Microsoft.Extensions.Logging.Console" Version="11.0.0" />
-        <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="11.0.100" />
+        <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.13.0" />
+        <PackageVersion Include="Microsoft.Extensions.Configuration.Json" Version="11.0.1" />
+        <PackageVersion Include="Microsoft.Extensions.Logging" Version="11.0.1" />
+        <PackageVersion Include="Microsoft.Extensions.Logging.Console" Version="11.0.1" />
+        <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="11.0.101" />
         <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
         <PackageVersion Include="Konnektr.Npgsql.Age" Version="2.1.0" />
         <PackageVersion Include="Neo4j.Driver" Version="6.5.1" />
         <PackageVersion Include="Npgsql" Version="11.0.0" />
-        <PackageVersion Include="OpenTelemetry" Version="1.21.0" />
-        <PackageVersion Include="OpenTelemetry.Exporter.Console" Version="1.21.0" />
-        <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.21.0" />
+        <PackageVersion Include="OpenTelemetry" Version="1.22.0" />
+        <PackageVersion Include="OpenTelemetry.Exporter.Console" Version="1.22.0" />
+        <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.0" />
         <PackageVersion Include="Serilog" Version="4.4.2" />
         <PackageVersion Include="Serilog.Enrichers.Process" Version="3.0.0" />
         <PackageVersion Include="Serilog.Enrichers.Thread" Version="4.0.0" />
@@ -43,7 +43,7 @@
         <PackageVersion Include="Serilog.Sinks.OpenTelemetry" Version="4.3.1" />
         <PackageVersion Include="Serilog.Sinks.Seq" Version="9.2.0" />
         <PackageVersion Include="Testcontainers.Neo4j" Version="4.17.0" />
-        <PackageVersion Include="Verify.XunitV3" Version="33.8.0" />
+        <PackageVersion Include="Verify.XunitV3" Version="33.9.4" />
         <PackageVersion Include="xunit.v3.mtp-v2" Version="4.0.4" />
         <!-- Narrow (non-MTP) xunit.v3 components for the shipped compatibility-test package:
              attributes + TestContext + ITraitAttribute (extensibility.core) and Assert (assert),
