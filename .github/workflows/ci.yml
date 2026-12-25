@@ -223,7 +223,7 @@ jobs:
           reporter: dotnet-trx
 
       - name: Upload coverage
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7
+        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
         if: steps.tests.outcome == 'success'
         with:
           directory: TestResults
